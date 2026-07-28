@@ -1,0 +1,6 @@
+@instapay_HostAddress = http://localhost:5096
+
+GET {{instapay_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
